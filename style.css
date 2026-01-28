@@ -1,0 +1,284 @@
+/* =====================
+   GLOBAL STYLES
+===================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root{
+  --yellow:#f5bf23;
+  --black:#111;
+  --white:#fff;
+  --gray:#666;
+  --light-bg:#f8f9fa;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:#fff;
+  color:#333;
+  line-height:1.7;
+}
+
+img{
+  max-width:100%;
+  display:block;
+}
+
+section{
+  padding:80px 0;
+}
+
+/* =====================
+   NAVBAR
+===================== */
+.navbar{
+  box-shadow:0 4px 15px rgba(0,0,0,.15);
+}
+
+.navbar-brand img{
+  max-height:45px;
+}
+
+.nav-pills .nav-link{
+  color:#fff;
+  font-weight:500;
+  transition:all .3s ease;
+}
+
+.nav-pills .nav-link.active,
+.nav-pills .nav-link:hover{
+  background:var(--yellow);
+  color:#000;
+}
+
+/* =====================
+   HOME / SLIDER
+===================== */
+.home-slide{
+  min-height:90vh;
+  display:flex;
+  align-items:center;
+  background-size:cover;
+  background-position:center;
+  position:relative;
+}
+
+.home-slide::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,.45);
+}
+
+.home-slide .container{
+  position:relative;
+  z-index:2;
+}
+
+.home-content{
+  background:rgba(0,0,0,.6);
+  padding:30px;
+  border-radius:12px;
+  max-width:750px;
+}
+
+.home-content h1{
+  font-size:2.2rem;
+  font-weight:700;
+  color:#fff;
+}
+
+.home-content p{
+  color:#ddd;
+  margin-top:10px;
+}
+
+.swiper-button-next,
+.swiper-button-prev{
+  color:#fff;
+}
+
+/* =====================
+   ABOUT
+===================== */
+.about .heading{
+  text-align:center;
+  font-size:2.2rem;
+  margin-bottom:40px;
+}
+
+.about .row{
+  display:flex;
+  flex-wrap:wrap;
+  gap:40px;
+  align-items:center;
+}
+
+.about .images{
+  flex:1 1 40%;
+  display:grid;
+  gap:20px;
+}
+
+.about .images img{
+  border-radius:12px;
+  box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.about .content{
+  flex:1 1 50%;
+}
+
+.about .content h3{
+  font-size:1.8rem;
+  margin-bottom:15px;
+}
+
+.about .content ul{
+  margin-top:15px;
+  padding-left:18px;
+}
+
+.about .content ul li{
+  margin-bottom:8px;
+}
+
+/* =====================
+   SERVICES
+===================== */
+#services h2{
+  font-weight:700;
+}
+
+.card{
+  border:none;
+  border-radius:15px;
+  box-shadow:0 10px 25px rgba(0,0,0,.08);
+  transition:transform .3s ease, box-shadow .3s ease;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 15px 35px rgba(0,0,0,.15);
+}
+
+.card-img-top{
+  max-height:140px;
+  object-fit:contain;
+}
+
+.card h5{
+  font-weight:600;
+  margin-bottom:10px;
+}
+
+.btn-warning{
+  background:var(--yellow);
+  border:none;
+  color:#000;
+  font-weight:500;
+}
+
+.btn-warning:hover{
+  background:#e0aa10;
+}
+
+/* =====================
+   PROJECTS
+===================== */
+.projects .heading{
+  font-size:2.2rem;
+  font-weight:700;
+}
+
+.projects img{
+  border-radius:10px;
+}
+
+.btn-outline-warning{
+  border-color:var(--yellow);
+  color:#000;
+}
+
+.btn-outline-warning:hover{
+  background:var(--yellow);
+  color:#000;
+}
+
+/* =====================
+   MODALS
+===================== */
+.modal-content{
+  border-radius:15px;
+}
+
+.modal-header{
+  background:var(--yellow);
+  color:#000;
+}
+
+.modal-title{
+  font-weight:600;
+}
+
+/* =====================
+   CONTACT
+===================== */
+#contact{
+  background:#111;
+}
+
+#contact h2{
+  color:#fff;
+  font-weight:700;
+}
+
+#contact .form-control{
+  border-radius:10px;
+  padding:12px;
+}
+
+#contact .form-control:focus{
+  border-color:var(--yellow);
+  box-shadow:none;
+}
+
+.contact-info{
+  color:#fff;
+}
+
+.contact-info i{
+  color:var(--yellow);
+}
+
+/* =====================
+   FOOTER
+===================== */
+footer{
+  font-size:.95rem;
+  letter-spacing:.5px;
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media(max-width:991px){
+  .home-content h1{
+    font-size:1.8rem;
+  }
+}
+
+@media(max-width:576px){
+  section{
+    padding:60px 15px;
+  }
+
+  .home-content{
+    padding:20px;
+  }
+}
